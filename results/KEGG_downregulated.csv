@@ -1,0 +1,2 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","zScore","pvalue","p.adjust","qvalue","geneID","Count"
+"Environmental Information Processing","Signaling molecules and interaction","hsa04080","Neuroactive ligand-receptor interaction","6/17","227/6711",0.026431718061674,10.434309406582,7.28692681003742,1.269052484951e-05,0.000761431490970597,0.000614488571660482,"SST/VGF/ADCYAP1/CRH/CHRM5/MAS1",6

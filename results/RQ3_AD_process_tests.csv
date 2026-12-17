@@ -1,0 +1,17 @@
+"category","go_id","direction","genes_in_category","DEGs_in_category","expected_by_chance","odds_ratio","p_value","FDR","significant"
+"Synaptic signaling","GO:0099536","Down in AD",747,11,2.1,6.5,6.00008196472132e-06,9.60013114355411e-05,TRUE
+"Nervous system process (neuronal function)","GO:0050877","Down in AD",887,6,2.5,2.58,0.0388542074798047,0.310833659838438,FALSE
+"Microglial cell activation","GO:0001774","Up in AD",38,1,0.1,14.64,0.0696776029763956,0.340239884666075,FALSE
+"Nervous system process (neuronal function)","GO:0050877","Up in AD",887,4,1.7,2.58,0.0850599711665188,0.340239884666075,FALSE
+"Inflammatory response","GO:0006954","Up in AD",692,2,1.3,1.56,0.380002852192849,1,FALSE
+"Synaptic signaling","GO:0099536","Up in AD",747,2,1.4,1.44,0.417332254984182,1,FALSE
+"Inflammatory response","GO:0006954","Down in AD",692,2,2,1.02,0.591438181042008,1,FALSE
+"Apoptotic process","GO:0006915","Up in AD",1639,2,3.1,0.62,0.831449935820011,1,FALSE
+"Mitochondrion","GO:0005739","Up in AD",1694,2,3.2,0.6,0.845549243231743,1,FALSE
+"Apoptotic process","GO:0006915","Down in AD",1639,3,4.7,0.62,0.857996607179484,1,FALSE
+"Mitochondrion","GO:0005739","Down in AD",1694,2,4.8,0.39,0.960613711920694,1,FALSE
+"Microglial cell activation","GO:0001774","Down in AD",38,0,0.1,0,1,1,FALSE
+"Oxidative phosphorylation","GO:0006119","Up in AD",136,0,0.3,0,1,1,FALSE
+"Oxidative phosphorylation","GO:0006119","Down in AD",136,0,0.4,0,1,1,FALSE
+"Response to amyloid-beta","GO:1904645","Up in AD",46,0,0.1,0,1,1,FALSE
+"Response to amyloid-beta","GO:1904645","Down in AD",46,0,0.1,0,1,1,FALSE

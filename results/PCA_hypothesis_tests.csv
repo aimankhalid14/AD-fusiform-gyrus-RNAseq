@@ -1,0 +1,3 @@
+"test","R2","statistic","p_value"
+"PERMANOVA: AD vs Control",0.189903169538983,1.87536267170345,0.066
+"Wilcoxon: PC1 AD vs Control",NA,6,0.222222222222222
