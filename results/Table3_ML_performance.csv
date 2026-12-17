@@ -1,0 +1,4 @@
+model,accuracy,sensitivity,specificity,AUC
+Logistic regression,0.8,0.6,1.0,0.84
+Random forest,0.8,0.6,1.0,0.84
+Linear SVM,0.7,0.6,0.8,0.88
